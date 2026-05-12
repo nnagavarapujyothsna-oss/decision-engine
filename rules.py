@@ -1,0 +1,7 @@
+# rules.py
+
+MAX_QUESTIONS = 5
+
+HIGH_SCORE = 8
+LOW_SCORE = 4
+LOW_DEPTH = 5
